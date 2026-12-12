@@ -1,16 +1,32 @@
-## Hi there 👋
+Merhaba, ben Kaan 👋
+Bilgisayar mühendisliği öğrencisiyim. Gömülü sistemler, yapay zeka, oyun geliştirme  alanlarında proje yaparak öğreniyorum. Şu an en çok robotik yazılım tarafında, yani donanım ile yapay zekanın buluştuğu yerde çalışıyorum.
 
-<!--
-**Kaan-45/Kaan-45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student learning by building: embedded systems, AI, game dev.
 
-Here are some ideas to get you started:
+🤖 Öne çıkan projeler
+Pet Robot: Kutu Kafalı Kedi
+Masada duran ve kullanıcının yüz ifadesine göre tepki veren kedi robot. 7 kişilik ekip projesi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Benim sorumluluğum: Router ve donanım soyutlama katmanı (HAL)
+
+asyncio tabanlı mesaj yönlendirici: görüntü işleme → beyin (kural tabanlı / LLM) → hareket
+ESP32 ile seri protokol: JSON komutlar, seq/ack, 1 sn'lik ping, bağlantı koparsa nötr pozisyona dönme
+HAL: Aynı kod hem ekrandaki simülatörü hem gerçek robotu (5 servo) sürüyor
+25 Hz keyframe animasyon oynatma ve interpolasyon, kafa takibi, refleks tablosu
+Beyin hata verirse ya da 5 sn içinde cevap gelmezse sistem durmuyor, güvenli moda geçiyor
+Avatar uygulamasıyla UDP bağlantısı ve her parça için pytest testleri
+Python asyncio pyserial Pydantic ESP32 MediaPipe pytest
+
+Saywright
+Türkçe sohbet ederek alışveriş sitesi kurduran yapay zeka destekli site oluşturucu. Claude API'nin çıktısı Zod şemasıyla sınırlanıyor, yani model kod yazmıyor, sadece doğrulanmış ayar dolduruyor. Canlı demo
+
+TypeScript Next.js Claude API Postgres
+
+🧭 Şu an üzerinde çalıştıklarım
+Pet Robot: gerçek donanıma geçiş
+Her ilgi alanında küçük bir proje (yakında)
+🛠️ Kullandığım araçlar
+Diller: Python · C/C++ · TypeScript Donanım: ESP32 · Servo motorlar · Wokwi simülatörü Diğer: Git/GitHub (PR akışı) · pytest · OpenCV/MediaPipe · Claude API
+
+📫 İletişim
+LinkedIn ·https://www.linkedin.com/in/kaan-mirac-akba%C5%9F-24b352355/ miracakbas134@gmail.com
