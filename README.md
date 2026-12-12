@@ -9,7 +9,7 @@ Bilgisayar mühendisliği öğrencisiyim. **Gömülü sistemler, yapay zeka ve o
 ## 🤖 Öne çıkan projeler
 
 ### [Pet Robot: Kutu Kafalı Kedi](https://github.com/KageRon7/pet-robot)
-Masada duran ve kullanıcının yüz ifadesine göre tepki veren kedi robot. **7 kişilik ekip projesi.**
+Masada duran ve kullanıcının yüz ifadesine göre tepki veren kedi robot. **8 kişilik ekip projesi.**
 
 **Benim sorumluluğum:** Router ve donanım soyutlama katmanı (HAL)
 - `asyncio` tabanlı mesaj yönlendirici: görüntü işleme → beyin (kural tabanlı / LLM) → hareket
